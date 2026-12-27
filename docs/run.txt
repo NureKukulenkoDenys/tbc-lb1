@@ -1,0 +1,41 @@
+Raw records: 250,000; prepared records: 248,450
+behavior_profile
+high_latency    10
+honest          25
+malicious        5
+unreliable      10
+Missed duties (%):
+behavior_profile
+high_latency     8.65
+honest           0.85
+malicious       11.83
+unreliable      19.69
+Missing latency: 0.39%; target failures: 8.64%
+Saved to data/
+Training: Logistic Regression
+Training: Random Forest
+Training: Histogram Gradient Boosting
+                             precision  recall      f1  pr_auc  roc_auc  threshold
+Baseline                        0.2980  0.6531  0.4093  0.3099   0.8168     0.1500
+Logistic Regression             0.6818  0.6168  0.6477  0.5810   0.8985     0.2715
+Random Forest                   0.6875  0.6729  0.6801  0.6026   0.9066     0.2990
+Histogram Gradient Boosting     0.6879  0.6684  0.6780  0.6007   0.9062     0.3364
+Data split: {'train': 173500, 'validation': 37500, 'test': 37450}
+Test failures: 9.04%
+Seven figures saved to figures/; models and metrics saved to models/
+test_chronological_split_and_metrics (test_simulator.SimulatorTests.test_chronological_split_and_metrics) ... ok
+test_domains_and_uniqueness (test_simulator.SimulatorTests.test_domains_and_uniqueness) ... ok
+test_next_epoch_target (test_simulator.SimulatorTests.test_next_epoch_target) ... ok
+test_population_and_counts (test_simulator.SimulatorTests.test_population_and_counts) ... ok
+test_rolling_features_no_future (test_simulator.SimulatorTests.test_rolling_features_no_future) ... ok
+test_seed_reproducible (test_simulator.SimulatorTests.test_seed_reproducible) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 1.752s
+
+OK
+Validator: 15; epoch: 4999; profile (analysis only): honest
+Stake: 44 ETH (simulated); model: Histogram Gradient Boosting; risk: 0.70%; threshold: 0.3364
+Predicted failure: 0; actual next-epoch failure (for verification only): 0
+Reputation: 9000 -> target 9930 -> updated 9500; selection weight: 41.8000
+Off-chain demonstration only. No transaction or financial penalty.

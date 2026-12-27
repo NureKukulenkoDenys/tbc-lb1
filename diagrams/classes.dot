@@ -1,0 +1,9 @@
+digraph C {
+graph [rankdir=TB,pad=.1,nodesep=.25,ranksep=.6,bgcolor="white"]
+node[shape=record,fontname="DejaVu Sans",fontsize=12,style=filled,fillcolor="#EFF5FA",color="#466789",margin=".15,.08"]
+edge[fontname="DejaVu Sans",fontsize=11,color="#466789"]
+v[label="{StakingVault|− stakes, status, unlockAt, pendingAmount\l|+ registerValidator()\l+ balanceOf(address)\l+ requestWithdraw(amount)\l+ completeWithdraw()\l+ applySlash(validator, amount)\l|«modifier» onlyRole(COURT_ROLE)\l«modifier» nonReentrant, whenNotPaused\l|«event» ValidatorRegistered, StakeSlashed\l«event» WithdrawalRequested, WithdrawalCompleted\l}"]
+s[label="{ValidatorSelector|− scores, lastEpoch, activeSet\l|+ setScore(validator, score, epoch,\l    evidenceHash, modelHash)\l+ selectProposer(round, randomness)\l+ getScore(address)\l+ activeScoreCount()\l|«modifier» onlyRole(ORACLE_ROLE)\l«modifier» onlyRole(OPERATOR_ROLE)\l«modifier» whenNotPaused\l|«event» ScoreUpdated\l«event» ProposerSelected\l}"]
+c[label="{SlashingCourt|− cases, appealWindow, executionDelay\l|+ fileEvidence(validator, hash, amount)\l+ appeal(caseId, counterHash)\l+ resolveAppeal(caseId, upheld)\l+ executePenalty(caseId)\l|«modifier» onlyRole(EVIDENCE_ROLE)\l«modifier» onlyRole(ARBITER_ROLE)\l«modifier» nonReentrant\l|«event» CaseOpened, AppealSubmitted\l«event» AppealResolved, PenaltyExecuted\l}"]
+s->v[label="читає стейк і стан"];c->v[label="викликає applySlash"]
+}

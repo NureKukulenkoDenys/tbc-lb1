@@ -1,0 +1,5 @@
+Validator: 15; epoch: 4999; profile (analysis only): honest
+Stake: 44 ETH (simulated); model: Histogram Gradient Boosting; risk: 0.70%; threshold: 0.3364
+Predicted failure: 0; actual next-epoch failure (for verification only): 0
+Reputation: 9000 -> target 9930 -> updated 9500; selection weight: 41.8000
+Off-chain demonstration only. No transaction or financial penalty.

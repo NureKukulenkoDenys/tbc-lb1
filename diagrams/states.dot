@@ -1,0 +1,7 @@
+digraph G {
+graph[pad=.14,nodesep=.35,ranksep=.35];node[shape=box,style="filled,rounded",fontname="DejaVu Sans",fontsize=12,color="#416682",fillcolor="#EFF5FA"];edge[fontname="DejaVu Sans",fontsize=10,color="#406487"]
+a[label="Немає реєстрації"];b[label="Активний"];c[label="Очікує виведення"];d[label="Вихід завершено"];e[label="Відкрито справу"];f[label="Апеляція"];g[label="Санкцію підтверджено"];h[label="Справу закрито"]
+a->b[label=" внесення стейку"];b->c[label=" запит"];c->b[label=" часткове виведення"];c->d[label=" увесь стейк"]
+e->f[label=" оскарження"];f->h[label=" апеляцію прийнято"];f->g[label=" відхилено"];e->g[label=" доказ підтверджено,\n строк сплив"];g->h[label=" одноразове списання"]
+{rank=same;a;e} {rank=same;b;f}
+}

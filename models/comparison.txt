@@ -1,0 +1,14 @@
+positives 21474 3387 14826 3261
+duplicate 0 missing 973 7957
+                  failure_current  double_sign  stake_eth
+behavior_profile                                         
+high_latency              0.12892           11      38.40
+honest                    0.00920           10      44.16
+malicious                 0.14332          515      30.60
+unreliable                0.20828           21      40.00
+Baseline [28852  5211  1175  2212]
+Logistic Regression [33088   975  1298  2089]
+Random Forest [33027  1036  1108  2279]
+Histogram Gradient Boosting [33036  1027  1123  2264]
+stake miss 0.07276597442678757 failure 0.08628326254375425 HHI 0.022388896317312824 max 0.030867221950024497
+reputation miss 0.054869906054173585 failure 0.06650120688824476 HHI 0.022980209257335606 max 0.03516863520057588

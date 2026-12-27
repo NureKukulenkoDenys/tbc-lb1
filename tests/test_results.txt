@@ -1,0 +1,11 @@
+test_chronological_split_and_metrics (test_simulator.SimulatorTests.test_chronological_split_and_metrics) ... ok
+test_domains_and_uniqueness (test_simulator.SimulatorTests.test_domains_and_uniqueness) ... ok
+test_next_epoch_target (test_simulator.SimulatorTests.test_next_epoch_target) ... ok
+test_population_and_counts (test_simulator.SimulatorTests.test_population_and_counts) ... ok
+test_rolling_features_no_future (test_simulator.SimulatorTests.test_rolling_features_no_future) ... ok
+test_seed_reproducible (test_simulator.SimulatorTests.test_seed_reproducible) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.553s
+
+OK

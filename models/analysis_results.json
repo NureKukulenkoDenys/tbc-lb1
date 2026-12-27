@@ -1,0 +1,73 @@
+{
+  "records": 248450,
+  "split": {
+    "train": 173500,
+    "validation": 37500,
+    "test": 37450
+  },
+  "test_failure_rate": 0.09044058744993325,
+  "features": [
+    "stake_eth",
+    "missed_current",
+    "latency_current",
+    "miss_rate_20",
+    "fail_rate_20",
+    "latency_avg_20",
+    "double_sign_100"
+  ],
+  "pr_auc_definition": "average_precision_score",
+  "models": {
+    "Baseline": {
+      "precision": 0.2979927253132157,
+      "recall": 0.6530853262474166,
+      "f1": 0.40925069380203516,
+      "pr_auc": 0.30992497898297944,
+      "roc_auc": 0.8167986305026547,
+      "threshold": 0.15
+    },
+    "Logistic Regression": {
+      "precision": 0.6817885117493473,
+      "recall": 0.6167700029524653,
+      "f1": 0.647651526895055,
+      "pr_auc": 0.5809637098703492,
+      "roc_auc": 0.8984614997370968,
+      "threshold": 0.27146341349503245
+    },
+    "Random Forest": {
+      "precision": 0.6874811463046757,
+      "recall": 0.6728668438145852,
+      "f1": 0.6800954938824232,
+      "pr_auc": 0.6025602400269557,
+      "roc_auc": 0.9065651992152197,
+      "threshold": 0.29900106075692023
+    },
+    "Histogram Gradient Boosting": {
+      "precision": 0.6879367973260407,
+      "recall": 0.6684381458517863,
+      "f1": 0.6780473195567536,
+      "pr_auc": 0.6007027893710659,
+      "roc_auc": 0.9062338042048748,
+      "threshold": 0.33635460754001795
+    }
+  },
+  "eda": {
+    "missed_by_profile": {
+      "high_latency": 8.645999999999999,
+      "honest": 0.8543999999999999,
+      "malicious": 11.828,
+      "unreliable": 19.692
+    },
+    "missing_latency_pct": 0.3892,
+    "latency_above_1500_pct": 3.1828000000000003,
+    "target_correlations": {
+      "stake_eth": -0.048768877984854415,
+      "missed_current": 0.558411130043663,
+      "latency_current": 0.49546266964351793,
+      "miss_rate_20": 0.37274089134533167,
+      "fail_rate_20": 0.3768206466252077,
+      "latency_avg_20": 0.31369629884143313,
+      "double_sign_100": 0.06247621601494295
+    }
+  },
+  "seed": 35
+}
